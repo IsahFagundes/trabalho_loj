@@ -1,0 +1,54 @@
+.body{
+    display: grid;
+    grid-template-areas: 
+     "primeiro primeiro"
+     "segundo terceiro"
+     "quarto quarto"; 
+    grid-template-rows: 100px 70px 500px 50px;
+    grid-template-columns: 1fr 2fr;
+}
+
+.primeiro{
+    grid-area: primeiro;    
+    background-color: rgb(243, 145, 194);
+}
+
+.segundo{
+    grid-area: segundo;
+    background-color: #f762a0;
+}
+
+.terceiro{
+    grid-area: terceiro;
+    background-color: hsl(330, 57%, 67%);
+}
+
+.quarto{
+    grid-area: quarto;
+    background-color: hsl(327, 43%, 55%);
+}
+
+
+
+@media only screen and (max-width:850px){
+    body{
+    display:grid;
+    grid-template-areas: 
+    "primeiro"
+    "segundo"
+    "terceiro"
+    "quarto";
+    grid-template-rows: 100px 50px 100px;
+    grid-template-columns: auto;
+    }
+}
+@media only screen and (max-width: 450px){
+body{
+    display: grid
+    "primeiro"
+    "segundo"
+    "terceiro"
+    "quarto";
+    grid-template-rows: 100px 500px 100px 50px;
+}
+}
